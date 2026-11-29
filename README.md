@@ -1,4 +1,4 @@
-# OpenCV Webcam Mask
+# OpenCV Webcam Mask — PRO-C121
 
 An OpenCV and NumPy experiment that processes webcam frames and previews the result alongside an image-based mask.
 
